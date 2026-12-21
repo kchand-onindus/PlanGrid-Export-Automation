@@ -1,0 +1,20 @@
+project_clean_name
+CN261069 - PIN135866.48 - Cocke - The rehabilitation of the bridge on I-40 over the Pigeon River and Hartford Road near L.M. 15.05
+CN261074 - PIN124242.00 - CLAIBORNE COUNTY - The construction of a concrete box beam bridge on S.R. 33 over South Fork Sycamore Creek
+CN263065 - PIN 124448.00 - Humphreys Co
+CN264067 - PIN135894.00 - DECATUR
+_CNY303-128634.14 - Cocke Co, Misc Safety Improvements on Local Roads
+_CNY303-128634.28 - Greene Co, Misc Safety Improvements on Local Roads
+_CNY303-131357.00 - Roane Co, SR61 Misc Safety Improvements
+_CNY303-132693.00 - Sevier Co, SR35 Misc Safety Improvements
+_CNZ025-130421.00 - Grainger Co, SR375 Resurfacing
+_CNZ026-127085.00 - Knox Co, SR33 Resurfacing from Rose Ave to Regal Ln
+Z CNZ045-130416.00 - Scott Co, SR29 Resurfacing from Tunnel Hill Road to near SR63 (Main Street)
+Z CNZ071-132804.00 - Hancock Co, SR33 Resurfacing from SR70 to Virginia State Line
+Z CNZ071-132806.00 - Hancock Co, SR70 Resurfacing from Hawkins County Line to Virginia State Line
+ZZ CNT391-127460.00 - Knox Co, I40 Resurfacing
+ZZ CNV024-130158.00 - Loudon Co, I-75 Resurfacing
+ZZ CNV133-129684.00 - Knox Co, I-40 Resurfacing, East of Campbell St
+ZZ CNX095-130430.00 - Monroe Co, SR307 Resurfacing from McMinn Co Line to SR68
+ZZ CNY079-131618.00 - Claiborne Co, SR345 Resurfacing from SR32 to SR63
+ZZ CNZ024-134008.00 - Grainger Co, SR32 Resurfacing from SR1 to Mountain View Rd
